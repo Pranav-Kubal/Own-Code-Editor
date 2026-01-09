@@ -1,12 +1,12 @@
 # Own-Code-Editor (🧑‍💻 Online Code Editor)
 
-📌 ## Overview
+📌 Overview
 
 The Own-Code-Editor is a web-based application built using HTML, CSS, and JavaScript that allows users to write and preview HTML, CSS, and JavaScript code in real time.
 
 This project is being developed as a learning-focused frontend project, with the goal of strengthening practical JavaScript and UI development skills.
 
-🎯 ## Project Objectives
+🎯 Project Objectives
 
   - Build a functional browser-based code editor from scratch
 
@@ -16,7 +16,7 @@ This project is being developed as a learning-focused frontend project, with the
 
   - Gain hands-on experience with JavaScript logic and live previews
 
-✨ ## Key Features 
+✨ Key Features 
 
   - Dedicated editors for HTML, CSS, and JavaScript
 
@@ -26,7 +26,7 @@ This project is being developed as a learning-focused frontend project, with the
 
   - Responsive layout for different screen sizes
 
-🛠️ ## Tech Stack
+🛠️ Tech Stack
 
 HTML – Structure
 
